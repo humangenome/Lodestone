@@ -82,7 +82,7 @@ The World backups window backs up the running world, downloads a backup and rest
 3. Open Lodestone and add the server's IP and port.
 4. Pick a character and click Connect.
 
-If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again, or turn Smart App Control off in Windows Security under App & browser control.
+If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again.
 
 If the app closes to update and then won't open, download `LodestoneSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/Lodestone/releases/latest) and run it again.
 
