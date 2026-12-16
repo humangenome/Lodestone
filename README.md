@@ -89,7 +89,9 @@ If Windows says Smart App Control blocked the installer, wait a day or two for W
 If the app closes to update and then won't open, download `LodestoneSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/Lodestone/releases/latest) and run it again.
 
 ### Host your own
-You need a Windows PC and Delverium's game files from your own Steam copy. The server download doesn't include the game. Setup, ports, RCON, the whitelist and the chat commands are in [LodestoneServer](https://github.com/HumanGenome/LodestoneServer).
+Delverium has Steam's launch check, so it closes at once when Steam didn't start it. How to get past that check on your own machine isn't written up yet.
+
+You also need a Windows PC and Delverium's game files from your own Steam copy. The server download doesn't include the game. Setup, ports, RCON, the whitelist and the chat commands are in [LodestoneServer](https://github.com/HumanGenome/LodestoneServer).
 
 ## Releases
 
