@@ -19,8 +19,6 @@ Include:
 - Lodestone version (e.g. `v0.3.4`)
 - Whether the issue is currently being exploited
 
-Reports are acknowledged within 72 hours and triaged within 7 days.
-
 ## Scope
 
 In scope:
