@@ -78,7 +78,7 @@ The World backups window backs up the running world, downloads a backup and rest
 
 ### Players
 1. Download `LodestoneSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/Lodestone/releases/latest/download/LodestoneSetup-latest.exe).
-2. Run it. If Windows shows "Windows protected your PC", choose More info, then Run anyway. The app updates itself after that.
+2. Run it. If Windows shows "Windows protected your PC", choose **More info**, then **Run anyway**. The app updates itself after that.
 3. Open Lodestone and add the server's IP and port.
 4. Pick a character and click Connect.
 
@@ -121,7 +121,7 @@ Yes. Download a backup in the app's World backups window, then pick that zip wit
 You and the server need the same Delverium build. The app checks before it connects and says whether you or the server's owner needs to update.
 
 ### Why does Windows warn about the installer?
-Windows shows "Windows protected your PC" for new apps it doesn't know yet. Choose More info, then Run anyway. You can check the file against the release's `checksums.txt`.
+Windows shows "Windows protected your PC" for new apps it doesn't know yet. Choose **More info**, then **Run anyway**. You can check the file against the release's `checksums.txt`.
 
 ## Contributing
 
