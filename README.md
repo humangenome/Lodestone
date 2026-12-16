@@ -78,9 +78,11 @@ The World backups window backs up the running world, downloads a backup and rest
 
 ### Players
 1. Download `LodestoneSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/Lodestone/releases/latest/download/LodestoneSetup-latest.exe).
-2. Run it. If Windows shows "Windows protected your PC", choose More info, then Run anyway. The app updates itself after that. It also starts with Windows: untick **Start with Windows** in the installer if you don't want that, or change it later in the app's Settings.
+2. Run it. If Windows shows "Windows protected your PC", choose More info, then Run anyway. The app updates itself after that.
 3. Open Lodestone and add the server's IP and port.
 4. Pick a character and click Connect.
+
+Lodestone starts with Windows. Untick **Start with Windows** in the installer, or turn it off later in the app's Settings.
 
 If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again.
 
