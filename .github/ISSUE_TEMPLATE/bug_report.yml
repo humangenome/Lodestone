@@ -13,7 +13,7 @@ body:
     id: lodestone-version
     attributes:
       label: Lodestone version
-      placeholder: "e.g. v0.2.4, and which download you installed"
+      placeholder: "e.g. v0.3.4, in the bottom right corner of the app"
     validations:
       required: true
 
@@ -45,7 +45,7 @@ body:
     id: steps
     attributes:
       label: Steps to reproduce
-      description: Be specific. Exact clicks, the address you entered, and anything you changed beforehand.
+      description: Exact clicks, and anything you changed beforehand. Leave out your server's address.
     validations:
       required: true
 
@@ -68,7 +68,7 @@ body:
     attributes:
       label: Logs
       description: |
-        Paste or attach the relevant log excerpts. The app writes its log next to its own settings; the release notes for your version say where.
+        In the app, open Settings and click **Open** next to the log folder, then attach `Lodestone.log`. Remove passwords and IP addresses first.
       render: text
 
   - type: checkboxes
@@ -79,4 +79,6 @@ body:
         - label: I've searched existing issues for a duplicate
           required: true
         - label: This is a Lodestone bug, not a hosting-provider support request
+          required: true
+        - label: I've removed passwords and anything else private from the logs I attached
           required: true

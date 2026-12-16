@@ -1,7 +1,5 @@
 # Contributing to Lodestone
 
-Short and to the point.
-
 ## Which repo do I file against?
 
 | You are looking at | File it here |
@@ -14,13 +12,13 @@ Short and to the point.
 
 Open an issue using the **Bug report** template. Include:
 
-- Lodestone version (the release tag, e.g. `v0.1.0`) and which download you used
+- Lodestone version (in the bottom right corner of the app, e.g. `v0.3.4`)
 - Your Delverium build (Steam build ID if you know it)
 - Steps to reproduce
-- The app log, and the server log if you host the server
+- The app log: in the app, open Settings and click **Open** next to the log folder, and attach `Lodestone.log`. Remove passwords and addresses first
 - Whether anyone else can reproduce it on a clean server
 
-If your issue is about a hosted server you rent (the control panel, billing or support), contact your host directly. Lodestone's GitHub issues are for the open-source app, server, and mods themselves.
+If your issue is about a hosted server you rent (the control panel, billing or support), contact your host directly.
 
 ## Feature requests
 
@@ -32,15 +30,7 @@ Do not open a public issue. See [SECURITY.md](.github/SECURITY.md).
 
 ## Pull requests
 
-This project does not accept code pull requests while it is pre-release. Once the first stable tag ships:
-
-- Branch from `main`, named `feat/<short-slug>` or `fix/<short-slug>`
-- One logical change per commit, short subject lines
-- Match the existing code style
-- Justify any new dependency in the pull request description
-- Run the test suite before opening the pull request
-
-Documentation and typo fixes are welcome at any time.
+Documentation and typo fixes are welcome. This project does not accept code pull requests.
 
 ## Code of conduct
 
