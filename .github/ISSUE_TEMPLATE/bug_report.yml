@@ -1,6 +1,6 @@
 name: Bug report
 description: Something in the Lodestone app or its mods is broken
-labels: ["bug", "needs-triage"]
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
