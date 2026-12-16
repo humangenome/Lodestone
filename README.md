@@ -78,7 +78,7 @@ The World backups window backs up the running world, downloads a backup and rest
 
 ### Players
 1. Download `LodestoneSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/Lodestone/releases/latest/download/LodestoneSetup-latest.exe).
-2. Run it. If Windows shows "Windows protected your PC", choose More info, then Run anyway. The app updates itself after that.
+2. Run it. If Windows shows "Windows protected your PC", choose More info, then Run anyway. The app updates itself after that. It also starts with Windows: untick **Start with Windows** in the installer if you don't want that, or change it later in the app's Settings.
 3. Open Lodestone and add the server's IP and port.
 4. Pick a character and click Connect.
 
@@ -113,7 +113,10 @@ On your PC, where Delverium keeps it, so you can bring any of your characters to
 Delverium's Online menu lists your Steam friends. On a PC with Lodestone installed, the server you last connected to appears in that menu as well.
 
 ### Can a world move between servers?
-Yes. Download a backup in the app's World backups window, then pick that zip with **Choose a world** on the other server. The world save is also a plain file on the server: stop both servers and copy it across.
+Yes. Download a backup in the app's World backups window, then pick that zip with **Choose a world** on the other server. The world is also a file in the server's folder, `<world name>.wsv` in `Users\<id>\Saves\World\`, with a folder of the same name beside it. Stop both servers and copy both across.
+
+### What happens when Delverium updates?
+You and the server need the same Delverium build. The app checks before it connects and says whether you or the server's owner needs to update.
 
 ### Why does Windows warn about the installer?
 Windows shows "Windows protected your PC" for new apps it doesn't know yet. Choose More info, then Run anyway. You can check the file against the release's `checksums.txt`.
