@@ -122,6 +122,9 @@ Yes. Download a backup in the app's World backups window, then pick that zip wit
 ### What happens when Delverium updates?
 You and the server need the same Delverium build. The app checks before it connects and says whether you or the server's owner needs to update.
 
+### Why am I stuck on "Loading world"?
+If you quit to the menu and rejoin the same server within about a minute, the server still holds your old session and the world never loads. Close Delverium completely before you rejoin, or wait a minute.
+
 ### Why does Windows warn about the installer?
 Windows shows "Windows protected your PC" for new apps it doesn't know yet. Choose **More info**, then **Run anyway**. You can check the file against the release's `checksums.txt`.
 
