@@ -99,8 +99,8 @@ This repo has the app's installer, `LodestoneSetup-<version>.exe` (also as `Lode
 
 ## Source
 
-- **Lodestone** (this repo): the app players install, the downloads and the documentation.
-- **[LodestoneServer](https://github.com/HumanGenome/LodestoneServer)**: the server download that runs beside Delverium's game files.
+- **Lodestone** (this repo): the app players install, the downloads and the documentation. The app is closed source.
+- **[LodestoneServer](https://github.com/HumanGenome/LodestoneServer)**: the server download that runs beside Delverium's game files. Its mods are closed source.
 
 ## FAQ
 
